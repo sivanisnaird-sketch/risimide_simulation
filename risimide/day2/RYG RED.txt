@@ -21,15 +21,7 @@
          WRITE_REGISTER(GREEN_LED, 0);
          delay();
  
-         WRITE_REGISTER(RED_LED, 0);
-         WRITE_REGISTER(YELLOW_LED, 0);
-         WRITE_REGISTER(GREEN_LED, 0);
-         delay();
- 
-         WRITE_REGISTER(RED_LED, 0);
-         WRITE_REGISTER(YELLOW_LED, 0);
-         WRITE_REGISTER(GREEN_LED, 0);
-         delay();
+        
      }
  
      return 0;
